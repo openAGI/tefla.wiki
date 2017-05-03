@@ -12,7 +12,8 @@ pip install tefla
 pip install tensorflow-gpu
 ```
 3. Try Tefla
- Examples
+ 
+    https://github.com/n3011/tefla/tree/master/examples
 
 ### Documentation
 https://n3011.github.io/tefla/
