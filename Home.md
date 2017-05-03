@@ -18,5 +18,5 @@ pip install tefla
 ### Documentation
 https://n3011.github.io/tefla/
 
-### LICENSE
-    MIT license
+### License
+    MIT License
