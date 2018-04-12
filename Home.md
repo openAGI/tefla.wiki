@@ -13,7 +13,7 @@ pip install tefla
 ```
 3. Try Tefla
  
-    https://github.com/n3011/tefla/tree/master/examples
+    https://github.com/openagi/models/tree/master/examples
 
 ### Documentation
 https://openagi.github.io/tefla/
